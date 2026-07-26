@@ -1,0 +1,17 @@
+{
+  "editor:insert-template": [
+    { "modifiers": ["Mod", "Shift"], "key": "T" }
+  ],
+  "daily-notes:goto-today": [
+    { "modifiers": ["Mod", "Shift"], "key": "N" }
+  ],
+  "switcher:open": [
+    { "modifiers": ["Mod"], "key": "O" }
+  ],
+  "command-palette:open": [
+    { "modifiers": ["Mod", "Shift"], "key": "P" }
+  ],
+  "app:quick-search": [
+    { "modifiers": ["Mod"], "key": "F" }
+  ]
+}

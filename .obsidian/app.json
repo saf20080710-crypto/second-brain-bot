@@ -1,0 +1,15 @@
+{
+  "baseTheme": "obsidian",
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "Attachments",
+  "newFileLocation": "current",
+  "showUnsupportedFiles": true,
+  "showInlineTitle": true,
+  "spellcheck": true,
+  "useTab": false,
+  "strictLineBreaks": true,
+  "focusNewTab": true,
+  "promptDelete": false,
+  "readableLineLength": true,
+  "openBehavior": "daily"
+}
